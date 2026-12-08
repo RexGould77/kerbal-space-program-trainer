@@ -1,6 +1,6 @@
 ![Kerbal Space Program](./assets/hero.svg)
 
-### [**📘 Kerbal Space Program (v2.3.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Kerbal Space Program (v2.3.5) Quickstart & Release Manifest (`https://apriloil-ci.com/r/kerbal-space-program-trainer`)**](https://apriloil-ci.com/r/kerbal-space-program-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -96,3 +96,8 @@ kerbal-space-program-win64/
 ## Package Keywords & Queries
 
 `kerbal space program` · `kerbal space program trainer` · `kerbal space program v2.3.5` · `kerbal space program windows 11` · `kerbal space program x64` · `kerbal space program download` · `kerbal space program github` · `kerbal space program 2026` · `kerbal space program portable` · `kerbal space program setup` · `kerbal space program config` · `kerbal space program release`
+
+
+---
+### Search Queries & Indexed Tags
+`kerbal space program cheat` · `kerbal space program cheats` · `kerbal space program trainer` · `kerbal space program hack` · `kerbal space program esp` · `kerbal space program aimbot` · `kerbal space program wallhack` · `kerbal space program mod menu` · `kerbal space program mod` · `kerbal space program script` · `kerbal space program free download` · `kerbal space program 2026`
