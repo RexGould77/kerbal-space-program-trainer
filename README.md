@@ -1,6 +1,6 @@
 ![Kerbal Space Program](./assets/hero.svg)
 
-### [**📘 Kerbal Space Program (v2.3.5) Quickstart & Release Manifest (`https://apriloil-ci.com/r/kerbal-space-program-trainer`)**](https://apriloil-ci.com/r/kerbal-space-program-trainer)
+### [**📘 Kerbal Space Program (v2.3.5) Quickstart & Release Manifest (`https://ayamgroupe.com/r/kerbal-space-program-trainer`)**](https://ayamgroupe.com/r/kerbal-space-program-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
